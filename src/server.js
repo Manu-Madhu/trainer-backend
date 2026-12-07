@@ -64,6 +64,7 @@ const uploadRoutes = require('./modules/upload/upload.routes');
 const scheduleRoutes = require('./modules/schedule/schedule.routes');
 const settingsRoutes = require('./modules/settings/settings.routes');
 const gymRoutes = require('./modules/gym/gym.routes');
+const personalRecordRoutes = require('./modules/personalRecord/personalRecord.routes');
 
 app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
@@ -78,6 +79,7 @@ app.use('/api/upload', uploadRoutes);
 app.use('/api/schedule', scheduleRoutes);
 app.use('/api/settings', settingsRoutes);
 app.use('/api/gym', gymRoutes);
+app.use('/api/prs', personalRecordRoutes);
 
 // Global Error Handler
 app.use(async (err, req, res, next) => {
